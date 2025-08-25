@@ -1,0 +1,43 @@
+{
+	"info": {
+		"_postman_id": "a1e009b0-7995-4d2f-8d9d-f505cf852d78",
+		"name": "Evershop Demo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46850585",
+		"_collection_link": "https://restless-crater-2837059.postman.co/workspace/Tuhin_SWE's-Workspace~9cf49e3e-f238-4852-8021-f4cfeafb4946/collection/46850585-a1e009b0-7995-4d2f-8d9d-f505cf852d78?action=share&source=collection_link&creator=46850585"
+	},
+	"item": [
+		{
+			"name": "ProductSearch",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "addProductToCart",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "viewCart",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "viewCheckout",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
